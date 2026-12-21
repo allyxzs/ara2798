@@ -1,0 +1,23 @@
+# ARA 2798 — Fauna Guide (local-first static agent)
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local notes, field recordings and exports (never commit observations)
+notes/
+recordings/
+exports/
+*.local.json
+
+# Node / test artifacts
+node_modules/
+npm-debug.log*
+coverage/
+
+# Build / deploy output
+_site/
+dist/
